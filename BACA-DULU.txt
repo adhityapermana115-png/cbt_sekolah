@@ -1,0 +1,5 @@
+1. Salin folder cbt-smakom ke C:\xampp\htdocs\
+2. Nyalakan Apache dan MySQL.
+3. Admin: http://localhost/cbt-smakom/admin.php (login pertama membuat akun admin, password min. 8)
+4. Isi Kelas, Mata Pelajaran, Siswa (catat passwordnya), lalu buat Ujian untuk hari ini.
+5. Murid: http://IP-LAPTOP/cbt-smakom/siswa.php (HP di WiFi yang sama).
